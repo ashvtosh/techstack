@@ -1,0 +1,249 @@
+[
+  {
+    "city": "Paris",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900",
+    "places": ["Eiffel Tower", "Louvre Museum", "Montmartre"],
+    "stays": [
+      { "name": "Hotel Le Meurice", "price": "$120/night" },
+      { "name": "Hôtel Regina", "price": "$150/night" }
+    ],
+    "faqs": [
+      { "q": "Best time to visit?", "a": "April–June and September–October." },
+      { "q": "Is English spoken widely?", "a": "Yes, especially in main tourist zones." }
+    ]
+  },
+  {
+    "city": "Tokyo",
+    "image": "https://images.unsplash.com/photo-1549693578-d683be217e58?w=900",
+    "places": ["Shibuya Crossing", "Senso-ji Temple", "Tokyo Tower"],
+    "stays": [
+      { "name": "Park Hyatt Tokyo", "price": "$180/night" },
+      { "name": "Cerulean Tower Hotel", "price": "$140/night" }
+    ],
+    "faqs": [
+      { "q": "Is Tokyo expensive?", "a": "Moderately, but transportation is affordable." },
+      { "q": "Do I need cash?", "a": "Cards accepted widely, but carry yen for small shops." }
+    ]
+  },
+  {
+    "city": "Dubai",
+    "image": "https://images.unsplash.com/photo-1506146332389-18140dc7b2fb?w=900",
+    "places": ["Burj Khalifa", "Dubai Mall", "Palm Jumeirah"],
+    "stays": [
+      { "name": "Atlantis The Palm", "price": "$200/night" },
+      { "name": "Burj Al Arab", "price": "$450/night" }
+    ],
+    "faqs": [
+      { "q": "Is Dubai safe?", "a": "Yes, it’s one of the safest cities in the world." },
+      { "q": "Best months to visit?", "a": "November to March." }
+    ]
+  },
+  {
+    "city": "New York",
+    "image": "https://images.unsplash.com/photo-1549921296-3e6d4f6f7a94?w=900",
+    "places": ["Central Park", "Statue of Liberty", "Times Square"],
+    "stays": [
+      { "name": "The Plaza", "price": "$300/night" },
+      { "name": "The Standard", "price": "$200/night" }
+    ],
+    "faqs": [
+      { "q": "Is tipping mandatory?", "a": "Yes, usually 18–20%." },
+      { "q": "Best way to get around?", "a": "Subway—cheap and fast." }
+    ]
+  },
+  {
+    "city": "London",
+    "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=900",
+    "places": ["Big Ben", "London Eye", "Tower Bridge"],
+    "stays": [
+      { "name": "The Savoy", "price": "$250/night" },
+      { "name": "The Langham", "price": "$220/night" }
+    ],
+    "faqs": [
+      { "q": "Weather in London?", "a": "Mild but unpredictable. Carry an umbrella." },
+      { "q": "Transport card?", "a": "Use an Oyster or contactless card." }
+    ]
+  },
+  {
+    "city": "Singapore",
+    "image": "https://images.unsplash.com/photo-1504805572947-34fad45aed93?w=900",
+    "places": ["Marina Bay Sands", "Sentosa", "Gardens by the Bay"],
+    "stays": [
+      { "name": "Marina Bay Sands", "price": "$240/night" },
+      { "name": "Ritz Carlton", "price": "$180/night" }
+    ],
+    "faqs": [
+      { "q": "Is Singapore expensive?", "a": "Yes, but public transport is cheap." },
+      { "q": "Is chewing gum banned?", "a": "Import is restricted." }
+    ]
+  },
+  {
+    "city": "Sydney",
+    "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=900",
+    "places": ["Opera House", "Harbour Bridge", "Bondi Beach"],
+    "stays": [
+      { "name": "The Langham Sydney", "price": "$230/night" },
+      { "name": "Shangri-La Sydney", "price": "$210/night" }
+    ],
+    "faqs": [
+      { "q": "Best time to visit?", "a": "September–November and March–May." },
+      { "q": "Is Sydney safe?", "a": "Yes, very safe for tourists." }
+    ]
+  },
+  {
+    "city": "Seoul",
+    "image": "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=900",
+    "places": ["Gyeongbokgung Palace", "Myeongdong", "Namsan Tower"],
+    "stays": [
+      { "name": "Lotte Hotel Seoul", "price": "$160/night" },
+      { "name": "Shilla Seoul", "price": "$180/night" }
+    ],
+    "faqs": [
+      { "q": "Is English common?", "a": "In tourist areas, yes." },
+      { "q": "Best Korean street foods?", "a": "Tteokbokki, hotteok, and gimbap." }
+    ]
+  },
+  {
+    "city": "Delhi",
+    "image": "https://images.unsplash.com/photo-1586538911270-4c9d6d1b4a5f?w=900",
+    "places": ["India Gate", "Red Fort", "Qutub Minar"],
+    "stays": [
+      { "name": "The Oberoi", "price": "$140/night" },
+      { "name": "ITC Maurya", "price": "$120/night" }
+    ],
+    "faqs": [
+      { "q": "Is Delhi safe?", "a": "Safe if precautions are taken." },
+      { "q": "Best food?", "a": "Chole bhature, kebabs, paranthas." }
+    ]
+  },
+  {
+    "city": "Mumbai",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=900",
+    "places": ["Gateway of India", "Marine Drive", "Colaba"],
+    "stays": [
+      { "name": "Taj Mahal Palace", "price": "$200/night" },
+      { "name": "Trident Nariman Point", "price": "$150/night" }
+    ],
+    "faqs": [
+      { "q": "Best time to visit?", "a": "November–February." },
+      { "q": "What to eat?", "a": "Vada pav, pav bhaji, seafood." }
+    ]
+  },
+  {
+    "city": "Bali",
+    "image": "https://images.unsplash.com/photo-1533013832432-6a69dac04a41?w=900",
+    "places": ["Ubud", "Kuta Beach", "Tanah Lot"],
+    "stays": [
+      { "name": "Four Seasons Bali", "price": "$260/night" },
+      { "name": "The Kayon Resort", "price": "$170/night" }
+    ],
+    "faqs": [
+      { "q": "Best time?", "a": "April–October." },
+      { "q": "Is Bali expensive?", "a": "Moderate, bargaining helps." }
+    ]
+  },
+  {
+    "city": "Bangkok",
+    "image": "https://images.unsplash.com/photo-1552465011-b4a1aa2adf66?w=900",
+    "places": ["Grand Palace", "Wat Arun", "Chatuchak Market"],
+    "stays": [
+      { "name": "Mandarin Oriental", "price": "$210/night" },
+      { "name": "Shangri-La Bangkok", "price": "$160/night" }
+    ],
+    "faqs": [
+      { "q": "Is Bangkok safe?", "a": "Yes, but beware of pickpockets." },
+      { "q": "Best food?", "a": "Pad Thai, mango sticky rice." }
+    ]
+  },
+  {
+    "city": "Kathmandu",
+    "image": "https://images.unsplash.com/photo-1570796156429-1c94e7aabc2d?w=900",
+    "places": ["Boudhanath Stupa", "Pashupatinath", "Durbar Square"],
+    "stays": [
+      { "name": "Hyatt Regency", "price": "$140/night" },
+      { "name": "Hotel Shanker", "price": "$90/night" }
+    ],
+    "faqs": [
+      { "q": "Altitude sickness?", "a": "Rare in the city, but common in high treks." },
+      { "q": "Best time?", "a": "October–December." }
+    ]
+  },
+  {
+    "city": "Istanbul",
+    "image": "https://images.unsplash.com/photo-1523966211575-eb4a01e7dd51?w=900",
+    "places": ["Hagia Sophia", "Blue Mosque", "Grand Bazaar"],
+    "stays": [
+      { "name": "Four Seasons Istanbul", "price": "$190/night" },
+      { "name": "Swissotel Bosphorus", "price": "$160/night" }
+    ],
+    "faqs": [
+      { "q": "Currency?", "a": "Turkish Lira." },
+      { "q": "Is Istanbul safe?", "a": "Yes, especially tourist zones." }
+    ]
+  },
+  {
+    "city": "Rome",
+    "image": "https://images.unsplash.com/photo-1526481280695-3c720685208b?w=900",
+    "places": ["Colosseum", "Trevi Fountain", "Vatican Museum"],
+    "stays": [
+      { "name": "Hotel Eden", "price": "$220/night" },
+      { "name": "The Rome Cavalieri", "price": "$180/night" }
+    ],
+    "faqs": [
+      { "q": "Best time?", "a": "April–June and late September." },
+      { "q": "Is Rome walkable?", "a": "Yes, very." }
+    ]
+  },
+  {
+    "city": "Hong Kong",
+    "image": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=900",
+    "places": ["Victoria Peak", "Tsim Sha Tsui", "Disneyland"],
+    "stays": [
+      { "name": "The Peninsula", "price": "$260/night" },
+      { "name": "Langham Hong Kong", "price": "$180/night" }
+    ],
+    "faqs": [
+      { "q": "Language?", "a": "Cantonese primarily, but English spoken widely." },
+      { "q": "Is HK expensive?", "a": "Yes—budget carefully." }
+    ]
+  },
+  {
+    "city": "Los Angeles",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900",
+    "places": ["Hollywood", "Santa Monica", "Griffith Observatory"],
+    "stays": [
+      { "name": "The Beverly Hills Hotel", "price": "$260/night" },
+      { "name": "W Hollywood", "price": "$180/night" }
+    ],
+    "faqs": [
+      { "q": "Best beaches?", "a": "Santa Monica, Venice Beach." },
+      { "q": "How to travel?", "a": "Car or Uber—city is huge." }
+    ]
+  },
+  {
+    "city": "Toronto",
+    "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=900",
+    "places": ["CN Tower", "Royal Ontario Museum", "Harbourfront"],
+    "stays": [
+      { "name": "Fairmont Royal York", "price": "$200/night" },
+      { "name": "Shangri-La Toronto", "price": "$240/night" }
+    ],
+    "faqs": [
+      { "q": "Weather?", "a": "Cold winters, pleasant summers." },
+      { "q": "Transport?", "a": "Subways, streetcars, and buses." }
+    ]
+  },
+  {
+    "city": "Barcelona",
+    "image": "https://images.unsplash.com/photo-1464790719320-516ecd75af6c?w=900",
+    "places": ["Sagrada Familia", "Park Güell", "La Rambla"],
+    "stays": [
+      { "name": "Majestic Hotel", "price": "$220/night" },
+      { "name": "W Barcelona", "price": "$260/night" }
+    ],
+    "faqs": [
+      { "q": "Best time?", "a": "May–July and September–October." },
+      { "q": "What to eat?", "a": "Tapas, paella, churros." }
+    ]
+  }
+]

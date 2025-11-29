@@ -1,0 +1,39 @@
+{
+  "destinations": [
+    {
+      "city": "Goa",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "places": [
+        "Baga Beach",
+        "Calangute Beach",
+        "Aguada Fort",
+        "Chapora Fort"
+      ],
+      "stays": [
+        { "name": "Taj Holiday Village", "price": "₹12,000 / night" },
+        { "name": "Novotel Goa Resort", "price": "₹9,500 / night" }
+      ],
+      "faqs": [
+        { "q": "Best time to visit Goa?", "a": "November to February." },
+        { "q": "What is Goa famous for?", "a": "Beaches, nightlife and seafood." }
+      ]
+    },
+    {
+      "city": "Manali",
+      "image": "https://images.unsplash.com/photo-1541410965313-8151b441c44c",
+      "places": [
+        "Solang Valley",
+        "Hidimba Temple",
+        "Old Manali Café Street"
+      ],
+      "stays": [
+        { "name": "The Himalayan", "price": "₹7,500 / night" },
+        { "name": "Snow Valley Resorts", "price": "₹4,200 / night" }
+      ],
+      "faqs": [
+        { "q": "Best time to visit Manali?", "a": "March to June for pleasant weather." },
+        { "q": "Is snow available?", "a": "Yes, December to February." }
+      ]
+    }
+  ]
+}
